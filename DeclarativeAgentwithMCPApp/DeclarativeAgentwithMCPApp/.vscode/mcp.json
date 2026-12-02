@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "orgc1e6763": {
+      "type": "http",
+      "url": "https://orgc1e6763d.crm8.dynamics.com/api/mcp"
+    }
+  }
+}

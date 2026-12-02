@@ -23,9 +23,7 @@ footer{border-top:1px solid var(--bd);padding:16px 20px;color:var(--mu);font-siz
 button{font:inherit;background:none;border:1px solid var(--bd);color:var(--tx);border-radius:6px;padding:5px 10px;cursor:pointer}
 pre{background:var(--bg);border:1px solid var(--bd);border-radius:6px;padding:10px;overflow-x:auto;font-size:13px;margin:6px 0}.Retired{color:#c50f1f}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .Retired{color:#ff8a8a}}:root[data-theme="dark"] .Retired{color:#ff8a8a}
 </style></head><body>
-<nav><b>D365 AI Agents Reference</b><a class="t" href="#/overview" id="n1">Overview</a><a class="t" href="#/agent/sam" id="n2">Sales agent</a><a class="t" href="#/copilot-studio" id="n3">Copilot Studio</a><button id="th" aria-label="Toggle theme">◐</button></nav>
-<main id="app"></main>
-<footer>Last verified: 28 November 2026 against Microsoft Learn and Microsoft blogs; the Sales agent page was re-checked against Microsoft Learn on 29 November 2026. Status, naming and licensing change often; check <a href="https://learn.microsoft.com/dynamics365/sales/ai-agent-overview" target="_blank" rel="noopener">Microsoft Learn</a> for the latest.</footer>
+<div id="root"></div>
 <script>
 var L="https://learn.microsoft.com/",D=L+"dynamics365/sales/",U="Refer to Microsoft documentation",
 C="Common prerequisites for built-in Sales agents: Power Platform administrator role, with AI Agents turned on in Power Platform admin center",
@@ -123,6 +121,8 @@ steps:[
 ["Publish the agent","Publish the validated agent so it appears in Microsoft 365 admin center > Agents > All agents. Learn’s Sales article states publishing as the step before copying; check the Agents Toolkit publishing guidance for the route that fits your tenant.",""],
 ["Copy it into Sales","Microsoft 365 admin center > Agents > All agents > Sales > Custom tools & knowledge > Choose agent > select your agent > Next > assign users or security groups > Save. Allow up to 24 hours. When you publish a new version, use Update from store.",""]],
 alt:["No-code: Agent Builder in Microsoft 365 Copilot","Low-code: Copilot Studio (also described on Learn as creating agents for Microsoft 365 Copilot)","Typed definition: Agents Toolkit with TypeSpec instead of JSON","Learn’s recommended pro-code path may also point to Work IQ Dev Tools (preview); check the current guidance"]};
+window.referenceData = { agents: A, extensions: X, declarativeAgent: DAB, salesLearnUrl: D + "ai-agent-overview" };
+/*
 function dab(){var o=DAB;return "<h3 style='margin:20px 0 4px;font-size:16px'><a href='"+o.u+"' target='_blank' rel='noopener'>"+o.t+" ↗</a></h3><p class='mu' style='margin:0'>"+o.w+"</p><b>Prerequisites</b>"+ul(o.pre)+"<b>Steps</b><ol>"+o.steps.map(function(s){return "<li><b>"+s[0]+".</b> "+s[1]+(s[2]?"<pre><code>"+esc(s[2])+"</code></pre>":"")+"</li>"}).join("")+"</ol><b>Other ways to build one</b>"+ul(o.alt)}
 function xt(a){var x=X[a.id];if(!x)return ul(a.ext);return (a.id=="sam"?"<b>Options</b>"+ul(a.ext):"")+x.map(function(o){return"<h3 style='margin:16px 0 4px;font-size:16px'><a href='"+o.u+"' target='_blank' rel='noopener'>"+o.t+" ↗</a></h3><p class='mu' style='margin:0'>"+o.w+"</p><b>Tools required</b>"+ul(o.tl)+"<b>Prerequisites</b>"+ul(o.pr)+"<b>Steps</b><ol>"+o.st.map(function(i){return"<li>"+i+"</li>"}).join("")+"</ol>"}).join("")+(a.id=="sam"?dab():"")}
 var $=function(i){return document.getElementById(i)},app=$("app"),ul=function(a){return"<ul>"+a.map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul>"},
@@ -146,4 +146,7 @@ function route(){var h=location.hash.replace(/^#\/?/,"").split("/");var s=h[0]==
 if(h[0]=="copilot-studio")cs();else if(h[0]=="agent")dt(h[1]);else ov();window.scrollTo(0,0)}
 $("th").onclick=function(){var r=document.documentElement,d=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");r.setAttribute("data-theme",d=="dark"?"light":"dark")};
 addEventListener("hashchange",route);route();
-</script></body></html>
+*/
+</script>
+<script type="module" src="/src/main.jsx"></script>
+</body></html>
